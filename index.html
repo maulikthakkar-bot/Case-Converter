@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Case Converter</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%23f2a70f'/%3E%3Ctext x='24' y='31' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='19' fill='%233b2a00'%3EA|a%3C/text%3E%3C/svg%3E">
 <meta name="claude:search" content="A text case converter. Type or paste text and switch it to uppercase, lowercase, title case, sentence case, camelCase, snake_case, kebab-case and more, then copy the result.">
 <style>
 :root{--bg:#eef1f7;--card:#fff;--ink:#17203a;--mute:#5b6480;--line:#c9d0e0;--accent:#2b47c9;--on:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -13,7 +14,9 @@
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
 main{max-width:46rem;margin:auto;padding:2rem 1rem}
-h1{margin:0 0 1rem;font:700 2rem Georgia,serif}
+.brand{display:flex;align-items:center;gap:.75rem;margin:0 0 1.25rem}
+.brand svg{width:3rem;height:3rem;flex:none}
+h1{margin:0;font:700 2rem Georgia,serif}
 textarea{width:100%;min-height:15rem;resize:vertical;padding:1rem;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px}
 .row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}
 button{font:inherit;padding:.45rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);cursor:pointer}
@@ -25,7 +28,13 @@ p{color:var(--mute);margin:0}
 </head>
 <body>
 <main>
+<header class="brand">
+<svg viewBox="0 0 48 48" role="img" aria-label="Case Converter logo">
+<rect width="48" height="48" rx="11" fill="#f2a70f"/>
+<text x="24" y="31" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="19" fill="#3b2a00">A|a</text>
+</svg>
 <h1>Case Converter</h1>
+</header>
 <textarea id="t" aria-label="Your text" placeholder="Type or paste your text here"></textarea>
 <p id="count" aria-live="polite"></p>
 <div class="row" id="modes"></div>
